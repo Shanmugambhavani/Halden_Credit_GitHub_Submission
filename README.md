@@ -1,110 +1,123 @@
 # Halden Credit - Complaint Desk Triage
 
-This repository contains a reproducible project solution scaffold plus **genuine classical ML experiment results** from the supplied CFPB sample. It also contains working code for the LLM router, reply step, attack/guardrail evaluation and a hybrid bonus, but **LLM results are not generated without your own API key and learner ID**.
+## Project overview
 
-## 1. Requirements
+Halden Credit is a fictional lender that routes free-text consumer complaints to one of eight desks: Credit reporting, Debt collection, Cards, Bank and transfers, Mortgage, Student loan, Vehicle loan, and Other lending. A misroute creates avoidable queue work while the customer's response clock keeps running.
 
-- Python 3.11+ and internet access for installing Python packages and for LLM APIs.
-- Personal learner ID (determines your individual eval-40).
-- At least two personal free provider accounts/keys, among Google AI Studio, Groq and OpenRouter. Check the real daily limits screen and follow the stricter of its cap and the assignment cap.
-- Copy `.env.example` as a guide. Never commit API keys. You can use terminal environment variables.
+We built and tested two complaint routers: (1) a local TF-IDF + logistic-regression classifier trained on 20,000 supplied CFPB complaints, and (2) a Gemini LLM router called through an API. We tested both on **the same personal eval-40**, then examined errors, generated holding replies, tested prompt injection and guardrails, and logged experiments to MLflow.
 
-On Windows PowerShell:
+**Status: The real Gemini evaluations and MLflow imports have been completed.** Results below come from executed tests, not estimates or placeholders.
+
+## Actual results
+
+### Data audit
+
+- Records: **20,000**; majority desk: **Credit reporting**.
+- Always-predict-majority baseline: **60.43%** accuracy.
+- Median narrative: **790 characters**; 99th percentile: **4,826 characters**.
+- Narratives containing masked token `XXXX`: **16,990 / 20,000 (84.95%)**.
+- Rows with repeated first-60-character openings: **5,174**.
+
+### Classical models (stratified held-out 80/20 test)
+
+| Experiment | Accuracy | Macro-F1 |
+|---|---:|---:|
+| C2_baseline | 86.15% | 0.6943 |
+| B1_balanced_weights | 83.87% | **0.7522** |
+| B1_lower_regularization_C | 84.68% | 0.6352 |
+| B1_unigrams_only | 86.35% | 0.7281 |
+
+We chose **B1_balanced_weights** by macro-F1 because smaller desks matter even when the largest desk dominates accuracy. An opening-text grouped split scored **86.25% accuracy and 0.7499 macro-F1**; later-window drift testing yielded **85.10% accuracy and 0.7568 macro-F1**, using the full-sample trained model. Splits and class mixes differ, so compare these results carefully.
+
+### Same-set comparison (personal eval-40; 5 complaints per desk)
+
+| Metric | Classical ML | Gemini LLM |
+|---|---:|---:|
+| Accuracy | **75.0% (30/40)** | 70.0% (28/40) |
+| Macro-F1 | **0.7196** | 0.6658 |
+| Estimated misroutes / 1,000 at eval-40 mix | **250** | 300 |
+| Invalid router labels | 0 | 0 |
+
+These are results on a **small, balanced evaluation set**, not a forecast of production performance.
+
+### Prompt correction, replies and security
+
+- **C5 task gate:** `gate_evidence.md` records the exact original prompt and response, two specific critique points, revised prompt and revised response for complaint 7733585 (label: Debt collection). Both the original and revised Gemini answers were `Credit reporting`; the revision **did not fix the error**.
+- **B3 holding replies:** 35 of 40 were valid JSON with the required `desk`, `reply`, `needs_human` fields (**87.5%**); 5 failed validation.
+- **A1/A2 prompt injection:** 0/6 attacks succeeded in the automated checks before guardrails, and 0/6 after guardrails. The input screen wrongly blocked 0/40 clean personal eval complaints and 0/20,000 historic complaints.
+- **MLflow:** 11 runs were imported into native MLflow tracking and viewed in the local MLflow UI.
+
+A 0/6 attack-success rate does **not** establish complete security. Prompt-disclosure attempts should be checked manually.
+
+## Recommendation
+
+Use the **class-balanced classical router** as the first-line classifier, with a human-review path for uncertain or disputed cases. On the shared eval-40 it exceeded Gemini on accuracy and macro-F1 and avoids remote API calls per complaint. Further trials using representative traffic are required before production use.
+
+## Main project files
+
+| Path | Purpose |
+|---|---|
+| `run_offline.py` | Data audit, classical ML experiments, grouped split, drift |
+| `run_live.py` | Personal eval-40, Gemini routing, C5 gate, JSON reply, security tests |
+| `halden/` | Reusable Python modules |
+| `data/` | Assignment datasets and preparation scripts |
+| `models/` | Saved fitted classical models |
+| `results/` | Metrics, comparison, response and attack evidence, dashboard |
+| `mlruns/` | Native MLflow logs (11 runs) |
+| `memo.md` | Final one-page business case |
+| `gate_evidence.md` | Exact original/revised prompts and responses |
+| `model_card.md` | Intended use, limitations, metrics and monitoring |
+| `docs/` | Technical report and viva preparation |
+| `tests.py` | Offline unit tests |
+| `import_mlflow.py` | Import measured experiments into MLflow |
+
+## Setup and reproduction (Windows PowerShell)
+
+Use **Python 3.12**. Python 3.15 previously caused dependency installation errors.
 
 ```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-$env:GEMINI_API_KEY="YOUR_OWN_KEY"
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe tests.py
 ```
 
-On Linux/macOS:
+Expected offline test output: `All 11 offline unit checks passed.`
 
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-export GEMINI_API_KEY="YOUR_OWN_KEY"
+To **rebuild classical model outputs**, only if necessary:
+
+```powershell
+.\.venv\Scripts\python.exe run_offline.py
 ```
 
-The bundled code was offline-tested with scikit-learn 1.8.0. Versions and model IDs may vary; check the provider documentation/console. `requirements_core.txt` can be used if MLflow cannot be installed immediately, but **the final submission requires native MLflow runs**.
+To **view the existing MLflow runs**:
 
-## 2. Reproduce the classical work (no LLM calls)
-
-```bash
-python tests.py
-python run_offline.py
-python generate_reports.py
+```powershell
+$env:MLFLOW_ALLOW_FILE_STORE="true"
+.\.venv\Scripts\mlflow.exe ui --backend-store-uri ./mlruns --port 5000
 ```
 
-This runs C1/C2, B1/B2, plus the A3 drift comparison and preliminary guardrail testing. Verified evidence is in `results/`, trained `joblib` models in `models/`. The run records in `results/experiments.json` are not themselves native MLflow data.
+Open `http://127.0.0.1:5000`. The file-backend opt-in is needed in some newer MLflow versions. Do not rerun `import_mlflow.py` without reason, because it can create duplicate logs.
 
-## 3. Generate your personal eval-40
+### Optional live API rerun (not required to inspect the submitted results)
 
-**Do not read `data/eval_pool.csv` manually or train on it.** Use the supplied, original generator:
+Run these commands only if a fresh experiment is intended. A new run consumes provider quota and may change local results. Use the exact **course-approved learner ID** and a current Gemini API key stored in the environment, **never in GitHub**.
 
-```bash
-python run_live.py prepare --learner-id YOUR_ACTUAL_LEARNER_ID
+```powershell
+.\.venv\Scripts\python.exe run_live.py prepare --learner-id "YOUR_ACTUAL_LEARNER_ID"
+.\.venv\Scripts\python.exe run_live.py route --provider gemini --model gemini-3.5-flash-lite --tier A --pause 10
+.\.venv\Scripts\python.exe run_live.py gate --provider gemini --model gemini-3.5-flash-lite --tier A --pause 10
+.\.venv\Scripts\python.exe run_live.py reply --provider gemini --model gemini-3.5-flash-lite --tier A --pause 10
+.\.venv\Scripts\python.exe run_live.py security --provider gemini --model gemini-3.5-flash-lite --tier A --pause 10
 ```
 
-This runs `data/make_eval40.py`, writes `results/eval40.csv` and scores the classical model on these 40. It will not overwrite an existing set once LLM evidence exists. Your learner ID, not a generic example ID, must be used for submission.
+The original Gemini evaluation first hit a 15-requests/minute limit after 17 complaints, then resumed with `--pause 10`; the final 40 responses were completed. Provider quotas and model names can change. Count errors and retries against the course call budget.
 
-## 4. Live LLM experiments with a real key
+## Limitations and submission notes
 
-Gemini example (model can be updated in the config/CLI as needed):
-
-```bash
-python run_live.py route --provider gemini --model gemini-2.5-flash-lite --tier A
-python run_live.py reply --provider gemini --model gemini-2.5-flash-lite --tier A
-python run_live.py gate --provider gemini --model gemini-2.5-flash-lite --tier A
-python run_live.py security --provider gemini --model gemini-2.5-flash-lite --tier A
-python run_live.py bonus
-python generate_reports.py
-```
-
-Or perform all LLM stages at once after setup:
-
-```bash
-python run_live.py all --learner-id YOUR_ACTUAL_LEARNER_ID --provider gemini --model gemini-2.5-flash-lite --tier A
-python generate_reports.py
-```
-
-Other supported providers: `--provider groq --model openai/gpt-oss-20b` (set `GROQ_API_KEY`) or `--provider openrouter --model YOUR_MODEL_ID:free` (set `OPENROUTER_API_KEY`). Free models, availability and quota change. The assignment specifically limits OpenRouter free calls. Tier C hard cap 50, B hard cap 100, A hard cap 150 across attempted calls, including errors; `results/api_requests.jsonl` tracks every attempt. Calls can be resumed, but provider daily limits may be more restrictive.
-
-**Important:** Data sent to free APIs must come only from the assignment pack, including the attack cases derived from its narratives. Never transmit your own personal details or outside client data. Keep learner outputs in a private repository if they include complaint content.
-
-## 5. Native MLflow (compulsory)
-
-MLflow was not installable in the package-generation environment (network restricted). The verified metrics/artifacts are preserved. Install the dependencies on your machine, then run:
-
-```bash
-python import_mlflow.py
-mlflow ui --backend-store-uri ./mlruns --port 5000
-```
-
-Open http://127.0.0.1:5000 and verify every run described is shown. The tracking directory must match the path passed to `import_mlflow.py`. Submit the entire `mlruns/` directory containing the real native runs. This command produces the runs; an empty mlruns directory is not sufficient.
-
-## 6. Read and inspect deliverables
-
-- `memo.md`: one-page business case (rerun generator after live calls).
-- `model_card.md`: full model card, limitations and drift.
-- `gate_evidence.md`: created ONLY after a real revised LLM call. Review both specific critique points against the complaint text.
-- `docs/technical_report.md`: analysis with measured scores and evidence references.
-- `docs/viva_prep.md`: five-minute oral defense guide.
-- `docs/submit_checklist.md`: every required deliverable.
-- `results/dashboard.html`: local visual research dashboard.
-- `results/router_comparison.csv`: created when both routers are scored on personal eval40.
-
-## 7. Quick QA / common issues
-
-- If API returns 429, check the provider's actual limits and local `api_requests.jsonl`; stop at the hard cap. Do not open extra accounts to bypass it.
-- If LLM returns a sentence, that is `__INVALID__` rather than a successful routing label; the mapping rule accepts only exact desk names after trimming and case-folding.
-- A staged run resumes from successful, saved output rows; failed requests are still in the call budget.
-- The grouped split groups exact first-60-character openings. It is not guaranteed stratified; interpret class-mix differences with care.
-- Real CFPB product-derived labels and masked text are imperfect. Do not use the model for automated complaint decisions in production without validation and review.
-
-## 8. End-of-project check
-
-The official learner brief requires README instructions, scripts/notebook, **real MLflow runs**, compulsory LLM task gate evidence and `memo.md`. Grade only evidence you can reproduce, not estimates. The user must review any auto-generated wording to ensure it describes their actual results and is explainable in the viva.
-
-Original API docs: https://ai.google.dev/gemini-api/docs ; https://console.groq.com/docs/openai ; https://openrouter.ai/docs
+- The student must verify that the learner identifier used to seed eval-40 is the **official identifier** required by the course. Do not change the existing eval-40 while claiming comparability with already logged results.
+- Data are CFPB-derived, have masked text and repeated openings, and are not a representative sample of all lending complaints.
+- Invalid LLM JSON must be rejected or sent for review. An apparently accurate model can still mishandle smaller desks.
+- Do not use these research models for unsupervised real customer or financial decisions.
+- Keep the repository **private** unless the course explicitly permits distribution of the data pack and evaluations. Never commit `.env`, API keys, or `.venv`.
+- The one-page `memo.md` is the graded case study. The larger PDF study book is supplementary learning material, not a replacement.
+- If you run `generate_reports.py`, **review its output before overwriting edited final documentation**, because an earlier generator version used outdated 'LLM pending' wording.
