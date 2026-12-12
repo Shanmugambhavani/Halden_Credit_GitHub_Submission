@@ -1,0 +1,30 @@
+{
+  "name": "B1_balanced_weights",
+  "recorded_at": "2026-12-09T00:00:17.479097+00:00",
+  "parameters": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 50000,
+    "min_df": 2,
+    "C": 1.0,
+    "class_weight": "balanced",
+    "seed": 42,
+    "split": "stratified_80_20"
+  },
+  "metrics": {
+    "accuracy": 0.83875,
+    "macro_f1": 0.7521558428683813,
+    "misroutes_per_1000": 161.25,
+    "unparseable": 0.0
+  },
+  "artifacts": [
+    "results\\B1_balanced_weights_metrics.json",
+    "results\\B1_balanced_weights_predictions.csv",
+    "results\\B1_balanced_weights_confusion.png"
+  ],
+  "metadata": {
+    "evidence_status": "measured locally; awaiting native MLflow import"
+  }
+}

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/mayan/Downloads/Halden_Credit_Complete_Project_Package/Halden_Credit_Project/mlruns/948143703267382883/17f840fd147d4c36bf01df21ff680d8c/artifacts
+end_time: 1797007428988
+entry_point_name: ''
+experiment_id: '948143703267382883'
+lifecycle_stage: active
+run_id: 17f840fd147d4c36bf01df21ff680d8c
+run_name: B1_unigrams_only
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797007428385
+status: 3
+tags: []
+user_id: mayan

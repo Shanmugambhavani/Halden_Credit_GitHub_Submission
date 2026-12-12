@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/mayan/Downloads/Halden_Credit_Complete_Project_Package/Halden_Credit_Project/mlruns/948143703267382883/15a1df8cd60c4d7cbba7fc5ee4fd2a4a/artifacts
+end_time: 1797007428373
+entry_point_name: ''
+experiment_id: '948143703267382883'
+lifecycle_stage: active
+run_id: 15a1df8cd60c4d7cbba7fc5ee4fd2a4a
+run_name: B1_lower_regularization_C
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797007428088
+status: 3
+tags: []
+user_id: mayan

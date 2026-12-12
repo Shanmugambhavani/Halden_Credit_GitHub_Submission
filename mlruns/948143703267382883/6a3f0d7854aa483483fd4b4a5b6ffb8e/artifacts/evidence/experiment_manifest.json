@@ -1,0 +1,23 @@
+{
+  "name": "C3_llm_eval40",
+  "recorded_at": "2026-12-11T16:16:35.828576+00:00",
+  "parameters": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "sample_size": 40,
+    "mapping_rule": "strip whitespace,casefold, exact label"
+  },
+  "metrics": {
+    "accuracy": 0.7,
+    "macro_f1": 0.6658098845598845,
+    "misroutes_per_1000": 300.00000000000006,
+    "unparseable": 0.0
+  },
+  "artifacts": [
+    "results\\llm_route.jsonl",
+    "results\\llm_eval40.csv",
+    "results\\llm_eval40_metrics.json",
+    "results\\llm_router_prompt.txt"
+  ],
+  "metadata": {}
+}

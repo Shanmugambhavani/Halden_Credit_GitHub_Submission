@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/mayan/Downloads/Halden_Credit_Complete_Project_Package/Halden_Credit_Project/mlruns/948143703267382883/cdbd9149b5244f2faa95fee4acc8f501/artifacts
+end_time: 1797007428076
+entry_point_name: ''
+experiment_id: '948143703267382883'
+lifecycle_stage: active
+run_id: cdbd9149b5244f2faa95fee4acc8f501
+run_name: B1_balanced_weights
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797007427821
+status: 3
+tags: []
+user_id: mayan

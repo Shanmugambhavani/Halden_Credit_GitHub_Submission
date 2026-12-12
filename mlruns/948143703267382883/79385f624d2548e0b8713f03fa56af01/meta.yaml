@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/mayan/Downloads/Halden_Credit_Complete_Project_Package/Halden_Credit_Project/mlruns/948143703267382883/79385f624d2548e0b8713f03fa56af01/artifacts
+end_time: 1797007429700
+entry_point_name: ''
+experiment_id: '948143703267382883'
+lifecycle_stage: active
+run_id: 79385f624d2548e0b8713f03fa56af01
+run_name: A3_drift_check
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797007429399
+status: 3
+tags: []
+user_id: mayan

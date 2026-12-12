@@ -1,0 +1,6 @@
+{
+  "count": 40,
+  "valid_json_with_exact_fields": 35,
+  "invalid_json_or_schema": 5,
+  "fallback_to_classical_count": 0
+}

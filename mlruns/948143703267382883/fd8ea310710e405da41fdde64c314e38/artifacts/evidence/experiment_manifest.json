@@ -1,0 +1,30 @@
+{
+  "name": "C2_baseline",
+  "recorded_at": "2026-12-09T00:00:03.750560+00:00",
+  "parameters": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 50000,
+    "min_df": 2,
+    "C": 1.0,
+    "class_weight": null,
+    "seed": 42,
+    "split": "stratified_80_20"
+  },
+  "metrics": {
+    "accuracy": 0.8615,
+    "macro_f1": 0.694335707346188,
+    "misroutes_per_1000": 138.49999999999994,
+    "unparseable": 0.0
+  },
+  "artifacts": [
+    "results\\C2_baseline_metrics.json",
+    "results\\C2_baseline_predictions.csv",
+    "results\\C2_baseline_confusion.png"
+  ],
+  "metadata": {
+    "evidence_status": "measured locally; awaiting native MLflow import"
+  }
+}

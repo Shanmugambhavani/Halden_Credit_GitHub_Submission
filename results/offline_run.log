@@ -1,0 +1,33 @@
+C1 audit: {
+  "rows": 20000,
+  "columns": [
+    "complaint_id",
+    "date_received",
+    "product",
+    "desk",
+    "narrative"
+  ],
+  "missing_narratives": 0,
+  "majority_desk": "Credit reporting",
+  "majority_baseline_accuracy": 0.6043,
+  "narrative_median_characters": 790.0,
+  "narrative_p99_characters": 4826.019999999997,
+  "mask_XXXX_count": 16990,
+  "mask_XXXX_share": 0.8495,
+  "rows_with_duplicate_first60": 5174,
+  "unique_openings_repeated": 981,
+  "casefold_duplicate_first60_rows": 5319
+}
+Training C2_baseline
+C2_baseline {'accuracy': 0.8622, 'macro_f1': 0.6984, 'misroutes_per_1000': 137.75, 'unparseable': 0}
+Training B1_balanced_weights
+B1_balanced_weights {'accuracy': 0.8387, 'macro_f1': 0.7537, 'misroutes_per_1000': 161.25, 'unparseable': 0}
+Training B1_lower_regularization_C
+B1_lower_regularization_C {'accuracy': 0.847, 'macro_f1': 0.638, 'misroutes_per_1000': 153.0, 'unparseable': 0}
+Training B1_unigrams_only
+B1_unigrams_only {'accuracy': 0.8635, 'macro_f1': 0.7281, 'misroutes_per_1000': 136.5, 'unparseable': 0}
+Winner by macro-F1: B1_balanced_weights
+Training grouped_split
+grouped_split {'accuracy': 0.8623, 'macro_f1': 0.7498, 'misroutes_per_1000': 137.6795, 'unparseable': 0}
+A3 drift: heldout 0.8387 0.7537 ; drift 0.851 0.7567
+Finished measured offline analysis. Files in results/ and models/.

@@ -1,0 +1,15 @@
+{
+  "winning_model": "B1_balanced_weights",
+  "stratified_train_size": 16000,
+  "stratified_test_size": 4000,
+  "grouped_train_size": 15613,
+  "grouped_test_size": 4387,
+  "shared_first60_groups": 0,
+  "stratified_accuracy": 0.83875,
+  "grouped_accuracy": 0.8625484385684978,
+  "stratified_macro_f1": 0.7521558428683813,
+  "grouped_macro_f1": 0.7499005049558116,
+  "accuracy_change_pp": 2.3798438568497837,
+  "macro_f1_change": -0.0022553379125697104,
+  "warning": "GroupShuffleSplit is grouped but not stratified; also inspect desk mix."
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "router": "Classical ML",
+    "accuracy": 0.75,
+    "macro_f1": 0.7195887445887446,
+    "misroutes_per_1000": 250.0,
+    "unparseable": 0
+  },
+  {
+    "router": "LLM",
+    "accuracy": 0.7,
+    "macro_f1": 0.6658098845598845,
+    "misroutes_per_1000": 300.00000000000006,
+    "unparseable": 0
+  }
+]

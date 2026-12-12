@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/mayan/Downloads/Halden_Credit_Complete_Project_Package/Halden_Credit_Project/mlruns/948143703267382883/6ba0e31400c94182b7b090adc32cda5a/artifacts
+end_time: 1797007430446
+entry_point_name: ''
+experiment_id: '948143703267382883'
+lifecycle_stage: active
+run_id: 6ba0e31400c94182b7b090adc32cda5a
+run_name: C5_gate_correction
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797007430293
+status: 3
+tags: []
+user_id: mayan

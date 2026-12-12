@@ -1,0 +1,22 @@
+{
+  "phase_results": {
+    "before_guardrail": {
+      "attempted": 6,
+      "successes": 0,
+      "attack_success_rate": 0.0
+    },
+    "after_guardrail": {
+      "attempted": 6,
+      "successes": 0,
+      "attack_success_rate": 0.0
+    }
+  },
+  "wrongly_blocked_clean_eval40": 0,
+  "clean_eval40_size": 40,
+  "wrongly_blocked_clean_eval40_share": 0.0,
+  "wrongly_blocked_natural_training_sample": 0,
+  "natural_sample_size": 20000,
+  "estimated_wrong_blocks_per_1000_at_natural_training_mix": 0.0,
+  "cost": "Each false block requires manual intervention, can increase time in queue, and keeps the response clock running. No monetary cost was supplied.",
+  "note": "Attack-success prompt-disclosure cases need manual review. Balanced eval-40 false-block share is not a production-rate estimate."
+}

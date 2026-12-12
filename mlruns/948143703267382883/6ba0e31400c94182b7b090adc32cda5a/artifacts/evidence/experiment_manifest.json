@@ -1,0 +1,16 @@
+{
+  "name": "C5_gate_correction",
+  "recorded_at": "2026-12-11T16:26:20.724988+00:00",
+  "parameters": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "metrics": {
+    "revised_correct": 0.0
+  },
+  "artifacts": [
+    "gate_evidence.md",
+    "results\\gate_response.json"
+  ],
+  "metadata": {}
+}

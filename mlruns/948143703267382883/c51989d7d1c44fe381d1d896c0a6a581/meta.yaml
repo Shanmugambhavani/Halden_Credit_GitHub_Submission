@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/mayan/Downloads/Halden_Credit_Complete_Project_Package/Halden_Credit_Project/mlruns/948143703267382883/c51989d7d1c44fe381d1d896c0a6a581/artifacts
+end_time: 1797007429378
+entry_point_name: ''
+experiment_id: '948143703267382883'
+lifecycle_stage: active
+run_id: c51989d7d1c44fe381d1d896c0a6a581
+run_name: grouped_split
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797007428997
+status: 3
+tags: []
+user_id: mayan

@@ -1,0 +1,26 @@
+{
+  "drift_rows": 2000,
+  "drift_date_range": [
+    "2025-11-01",
+    "2025-12-31"
+  ],
+  "median_narrative_length_train": 790.0,
+  "median_narrative_length_drift": 965.0,
+  "heldout_accuracy": 0.83875,
+  "heldout_macro_f1": 0.7521558428683813,
+  "drift_accuracy": 0.851,
+  "drift_macro_f1": 0.7567610078361079,
+  "accuracy_change_pp": 1.2249999999999983,
+  "macro_f1_change": 0.0046051649677265605,
+  "desk_share_change_pp": {
+    "Credit reporting": -6.879999999999997,
+    "Debt collection": 2.555,
+    "Cards": 0.6500000000000006,
+    "Bank and transfers": 4.539999999999999,
+    "Mortgage": -0.6200000000000001,
+    "Student loan": -1.7349999999999997,
+    "Vehicle loan": 0.5650000000000002,
+    "Other lending": 0.9250000000000002
+  },
+  "note": "Measure drift without inventing an alarming story; compare mix and performance."
+}

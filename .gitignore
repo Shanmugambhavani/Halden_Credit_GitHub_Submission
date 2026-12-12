@@ -1,0 +1,14 @@
+.env
+.env.local
+*.key
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pyc
+# The generated personal test set and API requests contain learner-specific evidence.
+# Keep them locally or in a private submission repo; do not publish publicly.
+results/eval40.csv
+results/llm_route.jsonl
+results/llm_reply.jsonl
+results/security_runs.jsonl
+results/api_requests.jsonl

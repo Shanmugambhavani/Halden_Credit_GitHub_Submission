@@ -1,0 +1,195 @@
+{
+  "count": 4000,
+  "correct": 3355,
+  "accuracy": 0.83875,
+  "macro_f1": 0.7521558428683813,
+  "misroutes_per_1000": 161.25,
+  "unparseable": 0,
+  "labels": [
+    "Credit reporting",
+    "Debt collection",
+    "Cards",
+    "Bank and transfers",
+    "Mortgage",
+    "Student loan",
+    "Vehicle loan",
+    "Other lending"
+  ],
+  "confusion_matrix": [
+    [
+      2051,
+      177,
+      92,
+      15,
+      22,
+      23,
+      24,
+      13,
+      0
+    ],
+    [
+      56,
+      339,
+      22,
+      9,
+      4,
+      0,
+      5,
+      3,
+      0
+    ],
+    [
+      16,
+      10,
+      295,
+      35,
+      0,
+      1,
+      1,
+      2,
+      0
+    ],
+    [
+      2,
+      4,
+      23,
+      359,
+      4,
+      0,
+      1,
+      2,
+      0
+    ],
+    [
+      3,
+      2,
+      2,
+      2,
+      118,
+      2,
+      0,
+      4,
+      0
+    ],
+    [
+      3,
+      1,
+      1,
+      4,
+      1,
+      112,
+      0,
+      1,
+      0
+    ],
+    [
+      6,
+      4,
+      3,
+      5,
+      0,
+      0,
+      50,
+      7,
+      0
+    ],
+    [
+      3,
+      7,
+      8,
+      5,
+      4,
+      0,
+      1,
+      31,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "per_desk": {
+    "Credit reporting": {
+      "precision": 0.958411214953271,
+      "recall": 0.8485726106743897,
+      "f1-score": 0.9001536098310292,
+      "support": 2417.0
+    },
+    "Debt collection": {
+      "precision": 0.6231617647058824,
+      "recall": 0.773972602739726,
+      "f1-score": 0.6904276985743381,
+      "support": 438.0
+    },
+    "Cards": {
+      "precision": 0.6614349775784754,
+      "recall": 0.8194444444444444,
+      "f1-score": 0.7320099255583127,
+      "support": 360.0
+    },
+    "Bank and transfers": {
+      "precision": 0.8271889400921659,
+      "recall": 0.9088607594936708,
+      "f1-score": 0.8661037394451147,
+      "support": 395.0
+    },
+    "Mortgage": {
+      "precision": 0.7712418300653595,
+      "recall": 0.8872180451127819,
+      "f1-score": 0.8251748251748252,
+      "support": 133.0
+    },
+    "Student loan": {
+      "precision": 0.8115942028985508,
+      "recall": 0.9105691056910569,
+      "f1-score": 0.8582375478927203,
+      "support": 123.0
+    },
+    "Vehicle loan": {
+      "precision": 0.6097560975609756,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6369426751592356,
+      "support": 75.0
+    },
+    "Other lending": {
+      "precision": 0.49206349206349204,
+      "recall": 0.5254237288135594,
+      "f1-score": 0.5081967213114754,
+      "support": 59.0
+    },
+    "accuracy": 0.83875,
+    "macro avg": {
+      "precision": 0.7193565649897715,
+      "recall": 0.792590995454537,
+      "f1-score": 0.7521558428683813,
+      "support": 4000.0
+    },
+    "weighted avg": {
+      "precision": 0.8578614216129808,
+      "recall": 0.83875,
+      "f1-score": 0.8441947336380867,
+      "support": 4000.0
+    }
+  },
+  "name": "B1_balanced_weights",
+  "parameters": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 50000,
+    "min_df": 2,
+    "C": 1.0,
+    "class_weight": "balanced"
+  },
+  "seed": 42,
+  "split": "stratified_80_20"
+}

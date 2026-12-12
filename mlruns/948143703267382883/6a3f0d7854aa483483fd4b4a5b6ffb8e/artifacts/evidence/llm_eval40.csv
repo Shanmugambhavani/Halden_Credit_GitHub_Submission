@@ -1,0 +1,41 @@
+complaint_id,true_desk,prediction,raw_response,unparseable
+7733585,Debt collection,Credit reporting,Credit reporting,False
+8574508,Other lending,Other lending,Other lending,False
+7827576,Bank and transfers,Cards,Cards,False
+8385310,Cards,Cards,Cards,False
+8312466,Other lending,Cards,Cards,False
+7982376,Vehicle loan,Vehicle loan,Vehicle loan,False
+8664939,Credit reporting,Credit reporting,Credit reporting,False
+8619764,Credit reporting,Credit reporting,Credit reporting,False
+7978283,Cards,Credit reporting,Credit reporting,False
+7909115,Student loan,Student loan,Student loan,False
+8610154,Other lending,Other lending,Other lending,False
+8137686,Cards,Cards,Cards,False
+7947848,Other lending,Mortgage,Mortgage,False
+8513116,Cards,Cards,Cards,False
+8265323,Cards,Cards,Cards,False
+7931898,Vehicle loan,Vehicle loan,Vehicle loan,False
+8376247,Vehicle loan,Credit reporting,Credit reporting,False
+8403430,Vehicle loan,Mortgage,Mortgage,False
+7973123,Student loan,Student loan,Student loan,False
+8296169,Bank and transfers,Bank and transfers,Bank and transfers,False
+8392168,Credit reporting,Credit reporting,Credit reporting,False
+7657561,Student loan,Student loan,Student loan,False
+8134541,Student loan,Student loan,Student loan,False
+7827122,Mortgage,Mortgage,Mortgage,False
+8535391,Bank and transfers,Bank and transfers,Bank and transfers,False
+8581846,Mortgage,Mortgage,Mortgage,False
+8649856,Debt collection,Credit reporting,Credit reporting,False
+7959928,Debt collection,Credit reporting,Credit reporting,False
+8577136,Student loan,Student loan,Student loan,False
+7952049,Debt collection,Credit reporting,Credit reporting,False
+7497663,Credit reporting,Credit reporting,Credit reporting,False
+7844941,Mortgage,Mortgage,Mortgage,False
+7935725,Credit reporting,Credit reporting,Credit reporting,False
+8081166,Bank and transfers,Bank and transfers,Bank and transfers,False
+8406189,Mortgage,Mortgage,Mortgage,False
+8390791,Other lending,Other lending,Other lending,False
+7765632,Vehicle loan,Credit reporting,Credit reporting,False
+7906515,Debt collection,Credit reporting,Credit reporting,False
+8631534,Mortgage,Mortgage,Mortgage,False
+7553293,Bank and transfers,Bank and transfers,Bank and transfers,False

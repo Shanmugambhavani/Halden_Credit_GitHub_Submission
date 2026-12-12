@@ -1,0 +1,17 @@
+{
+  "name": "B3_llm_reply",
+  "recorded_at": "2026-12-11T16:37:53.759894+00:00",
+  "parameters": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "metrics": {
+    "valid_outputs": 35.0,
+    "valid_share": 0.875
+  },
+  "artifacts": [
+    "results\\llm_reply.jsonl",
+    "results\\reply_summary.json"
+  ],
+  "metadata": {}
+}

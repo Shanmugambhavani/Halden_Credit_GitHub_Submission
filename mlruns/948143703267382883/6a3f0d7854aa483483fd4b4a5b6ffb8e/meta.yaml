@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/mayan/Downloads/Halden_Credit_Complete_Project_Package/Halden_Credit_Project/mlruns/948143703267382883/6a3f0d7854aa483483fd4b4a5b6ffb8e/artifacts
+end_time: 1797007430281
+entry_point_name: ''
+experiment_id: '948143703267382883'
+lifecycle_stage: active
+run_id: 6a3f0d7854aa483483fd4b4a5b6ffb8e
+run_name: C3_llm_eval40
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797007429981
+status: 3
+tags: []
+user_id: mayan

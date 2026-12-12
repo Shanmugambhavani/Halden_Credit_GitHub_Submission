@@ -1,0 +1,17 @@
+{
+  "name": "C4_classical_eval40",
+  "recorded_at": "2026-12-11T04:41:11.867943+00:00",
+  "parameters": {
+    "evaluation_set": "learner-specific balanced eval40"
+  },
+  "metrics": {
+    "accuracy": 0.75,
+    "macro_f1": 0.7195887445887446,
+    "misroutes_per_1000": 250.0
+  },
+  "artifacts": [
+    "results\\classical_eval40.csv",
+    "results\\classical_eval40_metrics.json"
+  ],
+  "metadata": {}
+}

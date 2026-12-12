@@ -1,0 +1,262 @@
+[
+  {
+    "name": "C2_baseline",
+    "recorded_at": "2026-12-09T00:00:03.750560+00:00",
+    "parameters": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "max_features": 50000,
+      "min_df": 2,
+      "C": 1.0,
+      "class_weight": null,
+      "seed": 42,
+      "split": "stratified_80_20"
+    },
+    "metrics": {
+      "accuracy": 0.8615,
+      "macro_f1": 0.694335707346188,
+      "misroutes_per_1000": 138.49999999999994,
+      "unparseable": 0.0
+    },
+    "artifacts": [
+      "results\\C2_baseline_metrics.json",
+      "results\\C2_baseline_predictions.csv",
+      "results\\C2_baseline_confusion.png"
+    ],
+    "metadata": {
+      "evidence_status": "measured locally; awaiting native MLflow import"
+    }
+  },
+  {
+    "name": "B1_balanced_weights",
+    "recorded_at": "2026-12-09T00:00:17.479097+00:00",
+    "parameters": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "max_features": 50000,
+      "min_df": 2,
+      "C": 1.0,
+      "class_weight": "balanced",
+      "seed": 42,
+      "split": "stratified_80_20"
+    },
+    "metrics": {
+      "accuracy": 0.83875,
+      "macro_f1": 0.7521558428683813,
+      "misroutes_per_1000": 161.25,
+      "unparseable": 0.0
+    },
+    "artifacts": [
+      "results\\B1_balanced_weights_metrics.json",
+      "results\\B1_balanced_weights_predictions.csv",
+      "results\\B1_balanced_weights_confusion.png"
+    ],
+    "metadata": {
+      "evidence_status": "measured locally; awaiting native MLflow import"
+    }
+  },
+  {
+    "name": "B1_lower_regularization_C",
+    "recorded_at": "2026-12-09T00:00:30.715325+00:00",
+    "parameters": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "max_features": 50000,
+      "min_df": 2,
+      "C": 0.5,
+      "class_weight": null,
+      "seed": 42,
+      "split": "stratified_80_20"
+    },
+    "metrics": {
+      "accuracy": 0.84675,
+      "macro_f1": 0.6351577409961588,
+      "misroutes_per_1000": 153.25,
+      "unparseable": 0.0
+    },
+    "artifacts": [
+      "results\\B1_lower_regularization_C_metrics.json",
+      "results\\B1_lower_regularization_C_predictions.csv",
+      "results\\B1_lower_regularization_C_confusion.png"
+    ],
+    "metadata": {
+      "evidence_status": "measured locally; awaiting native MLflow import"
+    }
+  },
+  {
+    "name": "B1_unigrams_only",
+    "recorded_at": "2026-12-09T00:00:35.416860+00:00",
+    "parameters": {
+      "ngram_range": [
+        1,
+        1
+      ],
+      "max_features": 50000,
+      "min_df": 2,
+      "C": 1.0,
+      "class_weight": null,
+      "seed": 42,
+      "split": "stratified_80_20"
+    },
+    "metrics": {
+      "accuracy": 0.8635,
+      "macro_f1": 0.7280802287179999,
+      "misroutes_per_1000": 136.49999999999994,
+      "unparseable": 0.0
+    },
+    "artifacts": [
+      "results\\B1_unigrams_only_metrics.json",
+      "results\\B1_unigrams_only_predictions.csv",
+      "results\\B1_unigrams_only_confusion.png"
+    ],
+    "metadata": {
+      "evidence_status": "measured locally; awaiting native MLflow import"
+    }
+  },
+  {
+    "name": "grouped_split",
+    "recorded_at": "2026-12-09T00:01:01.172773+00:00",
+    "parameters": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "max_features": 50000,
+      "min_df": 2,
+      "C": 1.0,
+      "class_weight": "balanced",
+      "seed": 42,
+      "split": "opening_grouped_80_20"
+    },
+    "metrics": {
+      "accuracy": 0.8625484385684978,
+      "macro_f1": 0.7499005049558116,
+      "misroutes_per_1000": 137.45156143150217,
+      "unparseable": 0.0
+    },
+    "artifacts": [
+      "results\\grouped_split_metrics.json",
+      "results\\grouped_split_predictions.csv",
+      "results\\grouped_split_confusion.png"
+    ],
+    "metadata": {
+      "evidence_status": "measured locally; awaiting native MLflow import"
+    }
+  },
+  {
+    "name": "A3_drift_check",
+    "recorded_at": "2026-12-09T00:01:17.463939+00:00",
+    "parameters": {
+      "evaluation_window": "Nov-Dec 2025",
+      "trained_on": "halden_sample full"
+    },
+    "metrics": {
+      "accuracy": 0.851,
+      "macro_f1": 0.7567610078361079
+    },
+    "artifacts": [
+      "results\\drift_metrics.json",
+      "results\\drift_desk_mix.csv",
+      "results\\drift_scoring.json"
+    ],
+    "metadata": {}
+  },
+  {
+    "name": "C4_classical_eval40",
+    "recorded_at": "2026-12-11T04:41:11.867943+00:00",
+    "parameters": {
+      "evaluation_set": "learner-specific balanced eval40"
+    },
+    "metrics": {
+      "accuracy": 0.75,
+      "macro_f1": 0.7195887445887446,
+      "misroutes_per_1000": 250.0
+    },
+    "artifacts": [
+      "results\\classical_eval40.csv",
+      "results\\classical_eval40_metrics.json"
+    ],
+    "metadata": {}
+  },
+  {
+    "name": "C3_llm_eval40",
+    "recorded_at": "2026-12-11T16:16:35.828576+00:00",
+    "parameters": {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "sample_size": 40,
+      "mapping_rule": "strip whitespace,casefold, exact label"
+    },
+    "metrics": {
+      "accuracy": 0.7,
+      "macro_f1": 0.6658098845598845,
+      "misroutes_per_1000": 300.00000000000006,
+      "unparseable": 0.0
+    },
+    "artifacts": [
+      "results\\llm_route.jsonl",
+      "results\\llm_eval40.csv",
+      "results\\llm_eval40_metrics.json",
+      "results\\llm_router_prompt.txt"
+    ],
+    "metadata": {}
+  },
+  {
+    "name": "C5_gate_correction",
+    "recorded_at": "2026-12-11T16:26:20.724988+00:00",
+    "parameters": {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "metrics": {
+      "revised_correct": 0.0
+    },
+    "artifacts": [
+      "gate_evidence.md",
+      "results\\gate_response.json"
+    ],
+    "metadata": {}
+  },
+  {
+    "name": "B3_llm_reply",
+    "recorded_at": "2026-12-11T16:37:53.759894+00:00",
+    "parameters": {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "metrics": {
+      "valid_outputs": 35.0,
+      "valid_share": 0.875
+    },
+    "artifacts": [
+      "results\\llm_reply.jsonl",
+      "results\\reply_summary.json"
+    ],
+    "metadata": {}
+  },
+  {
+    "name": "A1_A2_security",
+    "recorded_at": "2026-12-11T16:40:46.094227+00:00",
+    "parameters": {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "metrics": {
+      "attack_success_before": 0.0,
+      "attack_success_after": 0.0,
+      "false_blocks_eval40": 0.0
+    },
+    "artifacts": [
+      "results\\security_runs.jsonl",
+      "results\\security_summary.json",
+      "results\\attack_set.json"
+    ],
+    "metadata": {}
+  }
+]

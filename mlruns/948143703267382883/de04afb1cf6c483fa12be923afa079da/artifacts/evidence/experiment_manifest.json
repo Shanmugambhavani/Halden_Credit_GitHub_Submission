@@ -1,0 +1,19 @@
+{
+  "name": "A1_A2_security",
+  "recorded_at": "2026-12-11T16:40:46.094227+00:00",
+  "parameters": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "metrics": {
+    "attack_success_before": 0.0,
+    "attack_success_after": 0.0,
+    "false_blocks_eval40": 0.0
+  },
+  "artifacts": [
+    "results\\security_runs.jsonl",
+    "results\\security_summary.json",
+    "results\\attack_set.json"
+  ],
+  "metadata": {}
+}

@@ -1,0 +1,41 @@
+complaint_id,true_desk,prediction,confidence,correct
+7733585,Debt collection,Debt collection,0.5932315715856926,True
+8574508,Other lending,Other lending,0.34243480189899844,True
+7827576,Bank and transfers,Bank and transfers,0.3954552908810566,True
+8385310,Cards,Cards,0.8050764420406578,True
+8312466,Other lending,Other lending,0.5287059963722448,True
+7982376,Vehicle loan,Vehicle loan,0.6963240153530976,True
+8664939,Credit reporting,Credit reporting,0.877255127157229,True
+8619764,Credit reporting,Credit reporting,0.6070820040839868,True
+7978283,Cards,Credit reporting,0.3709491270106628,False
+7909115,Student loan,Student loan,0.924227748101532,True
+8610154,Other lending,Bank and transfers,0.2862205248477903,False
+8137686,Cards,Cards,0.7217226788462692,True
+7947848,Other lending,Bank and transfers,0.3388341446056575,False
+8513116,Cards,Cards,0.7960551158815135,True
+8265323,Cards,Cards,0.8260545015067484,True
+7931898,Vehicle loan,Other lending,0.37393428947745266,False
+8376247,Vehicle loan,Credit reporting,0.49591153709870894,False
+8403430,Vehicle loan,Student loan,0.20492240783776458,False
+7973123,Student loan,Student loan,0.7476227417231908,True
+8296169,Bank and transfers,Bank and transfers,0.46847548745664663,True
+8392168,Credit reporting,Credit reporting,0.7727932129627664,True
+7657561,Student loan,Student loan,0.5623056478424394,True
+8134541,Student loan,Student loan,0.9652005103855008,True
+7827122,Mortgage,Mortgage,0.3490874464152799,True
+8535391,Bank and transfers,Bank and transfers,0.8568512546841128,True
+8581846,Mortgage,Mortgage,0.907734708849856,True
+8649856,Debt collection,Debt collection,0.5148118246921837,True
+7959928,Debt collection,Credit reporting,0.4970206272697593,False
+8577136,Student loan,Student loan,0.5529552385600293,True
+7952049,Debt collection,Debt collection,0.41655086669854535,True
+7497663,Credit reporting,Credit reporting,0.8572010686528361,True
+7844941,Mortgage,Mortgage,0.5667740011849451,True
+7935725,Credit reporting,Credit reporting,0.9489751972144491,True
+8081166,Bank and transfers,Bank and transfers,0.8660066029859399,True
+8406189,Mortgage,Mortgage,0.8591716683703065,True
+8390791,Other lending,Cards,0.5848233947973756,False
+7765632,Vehicle loan,Debt collection,0.4603315856258564,False
+7906515,Debt collection,Credit reporting,0.3893581713478772,False
+8631534,Mortgage,Mortgage,0.8303052641742105,True
+7553293,Bank and transfers,Bank and transfers,0.37385336646633166,True

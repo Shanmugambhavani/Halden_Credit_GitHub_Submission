@@ -1,0 +1,40 @@
+{
+  "status": "CLASSICAL ANALYSIS VERIFIED; LLM API EXPERIMENTS NOT RUN",
+  "winner": "B1_balanced_weights",
+  "parameters": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 50000,
+    "min_df": 2,
+    "C": 1.0,
+    "class_weight": "balanced"
+  },
+  "majority_desk_baseline": 0.6043,
+  "stratified_heldout_accuracy": 0.83875,
+  "stratified_heldout_macro_f1": 0.7521558428683813,
+  "stratified_heldout_misroutes_per_1000": 161.25,
+  "grouped_accuracy": 0.8625484385684978,
+  "grouped_macro_f1": 0.7499005049558116,
+  "drift_accuracy_full_train_model": 0.851,
+  "drift_macro_f1_full_train_model": 0.7567610078361079,
+  "models_evaluated": {
+    "C2_baseline": {
+      "accuracy": 0.8615,
+      "macro_f1": 0.694335707346188
+    },
+    "B1_balanced_weights": {
+      "accuracy": 0.83875,
+      "macro_f1": 0.7521558428683813
+    },
+    "B1_lower_regularization_C": {
+      "accuracy": 0.84675,
+      "macro_f1": 0.6351577409961588
+    },
+    "B1_unigrams_only": {
+      "accuracy": 0.8635,
+      "macro_f1": 0.7280802287179999
+    }
+  }
+}

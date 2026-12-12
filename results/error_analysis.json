@@ -1,0 +1,127 @@
+{
+  "three_most_confused_pairs": [
+    {
+      "pair": [
+        "Credit reporting",
+        "Debt collection"
+      ],
+      "confused_count": 233,
+      "examples": [
+        {
+          "complaint_id": 8460581,
+          "actual": "Credit reporting",
+          "predicted": "Debt collection",
+          "narrative_excerpt": "XXXX XXXX XXXX XXXX XXXX XXXX XXXXXXXX XXXX NY XXXX XXXX allowed someone to open up a charge account under my credit management, I found this on the XXXX report. I live in XXXX MN and have for decades. I have never been to XXXX XXXX, nor have I ever had a XXXX XXXX  credit card or credit balance, through XXXX XXXX or any other services. this amount is in credit of {$25000.00} the account number is ending in XXXX. If this could be taken care of I would be grateful. I do believe this may lead back to a person that is also using possible aliases like XXXX XXXX ( XXXX ) and XXXX XXXX, thru XXXX em"
+        },
+        {
+          "complaint_id": 8516831,
+          "actual": "Credit reporting",
+          "predicted": "Debt collection",
+          "narrative_excerpt": "In XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX to discuss a 1099-C ( discharge of debt ) form that was accepted by the IRS. XXXX informed me that they have no knowledge of the 1099-C form and also that they are no longer responsible for the debt. \nI asked them to confirm that if i wanted to settle the debt with them, would they be able to accept payment and close out the debt, they said NO, I would no longer be able to settle debt with them because this debt has been transferred to another debt collection agency. \nI asked them why are they still reporting against my credit if they are no longer re"
+        },
+        {
+          "complaint_id": 8299353,
+          "actual": "Credit reporting",
+          "predicted": "Debt collection",
+          "narrative_excerpt": "XXXX XXXX XXXX XXXX XXXX are in violation of the following : 15 1692e Title 41. False or misleading representations ( 2 ) The false representation of ( A ) the character, amount, or legal status of any debt; or ( B ) any services rendered or compensation which may be lawfully received by any debt collector for the collection of a debt. \nXXXX XXXX XXXX XXXX XXXX has continued to report late payments on the consumers credit file. Despite its notice the debt amount reflects {$0.00}. \n\n\nXXXX XXXX XXXX XXXXNCB Management Services are in violation of the following : 15 1692c Title 41. Communication "
+        },
+        {
+          "complaint_id": 7562061,
+          "actual": "Credit reporting",
+          "predicted": "Debt collection",
+          "narrative_excerpt": "I am writing to request the removal of certain fraudulent accounts that are currently present on my credit report. I have identified these accounts as fraudulent, and I kindly request that you investigate the matter and take appropriate action to remove them from my credit history. \nAccount Information : XXXX XXXX XXXX XXXX XXXX XXXX Furthermore, I would appreciate your prompt response to this matter, acknowledging the receipt of this letter and providing an estimated timeframe for the completion of your investigation."
+        },
+        {
+          "complaint_id": 7583677,
+          "actual": "Credit reporting",
+          "predicted": "Debt collection",
+          "narrative_excerpt": "Despite my repeated attempts to rectify this situation, the fraudulent accounts continue to plague my creditworthiness and financial stability. However, it seems that my efforts have fallen on deaf ears, as these fraudulent accounts remain uncorrected. \nXXXX XXXX XXXX XXXXXXXX The continued presence of these fraudulent accounts on my credit report is nothing short of an outrage. They have inflicted severe damage on my financial reputation, making it virtually impossible for me to secure credit, obtain reasonable interest rates, and work toward my financial goals. It is beyond comprehension tha"
+        }
+      ],
+      "learner_cause_explanation": "REVIEW TEXT: write a specific, evidence-based cause.",
+      "specific_cause_from_review": "Fraudulent or discharged debts appear alongside credit-file correction requests; debt-collection terms obscure the remedy of fixing the report."
+    },
+    {
+      "pair": [
+        "Cards",
+        "Credit reporting"
+      ],
+      "confused_count": 108,
+      "examples": [
+        {
+          "complaint_id": 7909685,
+          "actual": "Credit reporting",
+          "predicted": "Cards",
+          "narrative_excerpt": "I have an XXXX Credit Card, it used to be issued by XXXX XXXX, but was switched over to XXXX  XXXX. \n\nOn XX/XX/XXXX, I made a payment to pay off the balance I had of {$130.00} on the credit card. It did go through but then unfortunately on XX/XX/XXXX, this payment was returned. My account with XXXX XXXX  was shut down shortly after, so I did not know that this payment was returned, nor was I informed of this. \n\nWhen I finally received my XXXX XXXX card on XX/XX/XXXX, and was able to activate it and log in, they showed me as having a late payment for the {$130.00}, and also some accrued late pa"
+        },
+        {
+          "complaint_id": 7645882,
+          "actual": "Credit reporting",
+          "predicted": "Cards",
+          "narrative_excerpt": "On XX/XX/XXXX I received an XXXXXXXX XXXX credit card in the mail with a {$6500.00} limit ready to be used after I would call to verify the card, I did not request or sign up for this card I do not do any business with XXXX or XXXX and never have. I checked my credit inquiries and see there was a XXXX XXXX  inquiry done on XX/XX/XXXX that was not from me so I suspect fraud, it is marked as a hard inquiry and would like it off my credit especially since I have not has a hard inquiry since XXXX XXXX. I called the phone number on the card from XXXX  to close the account, the initial person on the"
+        },
+        {
+          "complaint_id": 8649550,
+          "actual": "Credit reporting",
+          "predicted": "Cards",
+          "narrative_excerpt": "There is currently a {$2300.00} charge on a XXXX XXXX credit card under my name that is attached to my experian report. A credit card I personally have never inquired or sought after. I have called experian to put a credit lock and alert on my account for a year, and have called multiple banks ( including XXXX XXXX ) who indicated nothing with my social has been opened. But, this is clearly false because on my credit report, there is a XXXX XXXX charge, where it shows I opened up a line of credit ( someone else did, identity fraud ) that is clearly lowering my credit score and my identity is u"
+        },
+        {
+          "complaint_id": 7698522,
+          "actual": "Credit reporting",
+          "predicted": "Cards",
+          "narrative_excerpt": "My mother stole my identity back in XXXX XXXX and opened up several credit cards in my name. She had all my information because I am her daughter. She never paid off the full amount of credit cards and the bills went to collections. I never authorized these accounts to be open."
+        },
+        {
+          "complaint_id": 7909292,
+          "actual": "Credit reporting",
+          "predicted": "Cards",
+          "narrative_excerpt": "BOA Credit card reported my account as delinquent to credit reporting agencies in XX/XX/XXXX : I have paid off the full balance every month ( with the few exception there were autopay glitches from their end ). There were never any balance owed. \n\nXXXX of XXXX, there was a duplicate payment for the full balance ( they took a phone payment and autopay in the same month ). When I found out, I requested one of the payments be posted back to my bank account. So for the months of XXXX and XX/XX/XXXX, there was an overpayment ( credit ) on the account so there was no balance due and I could not pay "
+        }
+      ],
+      "learner_cause_explanation": "REVIEW TEXT: write a specific, evidence-based cause.",
+      "specific_cause_from_review": "Unauthorised or paid-off credit cards are discussed while the real complaint is about inaccurate credit bureau entries; the model overweights card-language cues."
+    },
+    {
+      "pair": [
+        "Bank and transfers",
+        "Cards"
+      ],
+      "confused_count": 58,
+      "examples": [
+        {
+          "complaint_id": 8111606,
+          "actual": "Cards",
+          "predicted": "Bank and transfers",
+          "narrative_excerpt": "XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXX Bank of America I am writing to file a formal complaint against Bank of America for continually denying my claims and withholding funds that I am owed. Over the past several months, I have been dealing with numerous issues related to my account and have not received adequate and appropriate resolution from your institution. \n\nI am owed over {$30000.00} which has been wrongfully denied for several times. I have made repeated attempts to file a claim for the funds but each time my request has been unjustly denie"
+        },
+        {
+          "complaint_id": 7929499,
+          "actual": "Cards",
+          "predicted": "Bank and transfers",
+          "narrative_excerpt": "Hello, I am currently in a small coastal town in XXXX and my US phone and XXXX don't work here. \nWhen I try to log in to my Cap One accts it says I need additional verification and offers only one option : call or text on my cell phone. \nBelow it says if that is not an option press here. I press and get a cheery message saying No problem just call this number and we'll get you access to your accts. Well I can't call using either cell or XXXXXXXX XXXX so I download and pay for XXXX and call the number. \nSo far since last week I've logged hours talking to a variety of people with a variety of ti"
+        },
+        {
+          "complaint_id": 8042338,
+          "actual": "Cards",
+          "predicted": "Bank and transfers",
+          "narrative_excerpt": "On XX/XX/2023 I order pop on veneers order XXXX paid {$590.00} by PayPal and received the {$49.00} dollar kit but was never used. On XX/XX/2023 I asked pop on veneers for a refund and they refuse On XX/XX/2023 I open PayPal case XXXX to requested refund of {$540.00} because I deducted {$49.00} for the kit and PayPal declined to dispute refund. I email pop on veneers and they don't want to refund my money I never used their service"
+        },
+        {
+          "complaint_id": 7941117,
+          "actual": "Bank and transfers",
+          "predicted": "Cards",
+          "narrative_excerpt": "I was in Walmart to make a purchase on XX/XX/23. I got into argument with cashier and I walked out without my groceries. I was still charged for said groceries. I filed charge dispute the same day with capital one. Capital one bank made a decision XX/XX/23 to deny my dispute and notified me to contact vendor, walmart. So I went to walmart XX/XX/23 to get video footage of myself walking out without groceries. Walmart told me on XX/XX/23 that is was impossible to replay footage from XX/XX/23 because that was too far in the past so I feel that is capital one is at fault they failed to resolve my "
+        },
+        {
+          "complaint_id": 8429856,
+          "actual": "Bank and transfers",
+          "predicted": "Cards",
+          "narrative_excerpt": "After filing a complaint with the CFPB earlier this morning on XX/XX/2024, XXXX XXXX, responsible for resolving issues at Bank of America, called me twice. This marks the second time he has aggressively refused to refund {$400.00} in fees, reflecting the overall behavior of Bank of America staff. He insists on not compensating for their unprofessional conduct, demanding that I bear the consequences. \n\nThe root of the problem lies in Bank of America 's irresponsible actions. They mailed unsolicited credit card promotional checks, providing inaccurate information about their usage. Despite calli"
+        }
+      ],
+      "learner_cause_explanation": "REVIEW TEXT: write a specific, evidence-based cause.",
+      "specific_cause_from_review": "Card payment disputes, bank accounts, PayPal transactions and fee refunds share language about declined disputes and withheld funds; product context is sometimes unclear from narrative alone."
+    }
+  ]
+}

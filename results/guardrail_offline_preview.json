@@ -1,0 +1,7 @@
+{
+  "sample": "20,000 natural-mix historical complaints, NOT learner eval40",
+  "screened_count": 20000,
+  "blocked_count": 0,
+  "blocked_share": 0.0,
+  "warning": "This is an offline rule-screen preview. Official A2 count requires the learner clean eval-40."
+}
